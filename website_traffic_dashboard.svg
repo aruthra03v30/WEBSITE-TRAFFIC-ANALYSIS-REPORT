@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+<title id="title">Website Traffic Analysis — sample data</title><desc id="desc">Event counts, popular pages and traffic sources for ten synthetic sample events.</desc>
+<rect width="1100" height="650" rx="24" fill="#f7f9fc"/>
+<text x="56" y="62" font-family="Arial" font-size="30" font-weight="700" fill="#172033">Website Traffic Analysis</text>
+<text x="56" y="96" font-family="Arial" font-size="16" fill="#64748b">Synthetic sample data • 10 events • 4 sessions</text>
+<text x="56" y="155" font-family="Arial" font-size="21" font-weight="700" fill="#24324a">Event distribution</text>
+<g font-family="Arial" font-size="15" fill="#334155"><text x="56" y="225">Pageviews</text><text x="56" y="295">Clicks</text></g>
+<g fill="#2563eb"><rect x="190" y="198" width="600" height="38" rx="8"/><rect x="190" y="268" width="150" height="38" rx="8"/></g>
+<g font-family="Arial" font-size="15" font-weight="700" fill="#172033"><text x="805" y="223">8</text><text x="355" y="293">2</text></g>
+<line x1="56" y1="350" x2="1044" y2="350" stroke="#dbe3ee" stroke-width="2"/>
+<text x="56" y="395" font-family="Arial" font-size="21" font-weight="700" fill="#24324a">Page visits and traffic sources</text>
+<text x="56" y="430" font-family="Arial" font-size="16" font-weight="700" fill="#475569">Page</text>
+<g font-family="Arial" font-size="15" fill="#334155"><text x="56" y="475">/</text><text x="56" y="520">/products</text><text x="56" y="565">/blog</text><text x="56" y="610">/about</text><text x="56" y="645">/checkout</text></g>
+<g fill="#0f9d78"><rect x="180" y="454" width="270" height="24" rx="6"/><rect x="180" y="499" width="270" height="24" rx="6"/><rect x="180" y="544" width="180" height="24" rx="6"/><rect x="180" y="589" width="90" height="24" rx="6"/><rect x="180" y="634" width="90" height="12" rx="6"/></g>
+<g font-family="Arial" font-size="14" font-weight="700" fill="#172033"><text x="462" y="472">3</text><text x="462" y="517">3</text><text x="372" y="562">2</text><text x="282" y="607">1</text><text x="282" y="646">1</text></g>
+<text x="650" y="465" font-family="Arial" font-size="16" font-weight="700" fill="#475569">Traffic sources</text>
+<g font-family="Arial" font-size="15" fill="#334155"><text x="650" y="505">Google</text><text x="650" y="550">Social</text><text x="650" y="595">Direct</text></g>
+<g fill="#7c3aed"><rect x="735" y="484" width="225" height="24" rx="6"/><rect x="735" y="529" width="135" height="24" rx="6"/><rect x="735" y="574" width="90" height="24" rx="6"/></g>
+<g font-family="Arial" font-size="14" font-weight="700" fill="#172033"><text x="970" y="502">5</text><text x="880" y="547">3</text><text x="835" y="592">2</text></g></svg>
