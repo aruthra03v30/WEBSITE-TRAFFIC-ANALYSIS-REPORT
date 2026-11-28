@@ -63,3 +63,10 @@ The click-through rate in this starter is calculated as clicks divided by pagevi
 
 **Aruthra V. S** — MCA Student  
 [GitHub profile](https://github.com/aruthra03v30)
+
+
+## 📊 Sample Dashboard
+
+![Website traffic dashboard](website_traffic_dashboard.svg)
+
+*This visual is generated from the ten-row synthetic sample CSV included in this repository. It demonstrates event, page, and source summaries; it is not a result from a live website or the original project dataset.*
